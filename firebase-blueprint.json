@@ -1,0 +1,68 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "User profile information",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "User ID" },
+        "email": { "type": "string", "format": "email", "description": "User email" },
+        "role": { "type": "string", "enum": ["admin", "user"], "description": "User role" }
+      },
+      "required": ["uid", "email", "role"]
+    },
+    "Raid": {
+      "title": "Raid",
+      "description": "Raid information",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "description": "Raid ID" },
+        "title": { "type": "string", "description": "Raid title" },
+        "description": { "type": "string", "description": "Raid description" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Creation timestamp" }
+      },
+      "required": ["id", "title", "createdAt"]
+    },
+    "Payout": {
+      "title": "Payout",
+      "description": "Payout information",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "description": "Payout ID" },
+        "userId": { "type": "string", "description": "User ID" },
+        "amount": { "type": "number", "description": "Payout amount" },
+        "date": { "type": "string", "format": "date", "description": "Payout date" }
+      },
+      "required": ["id", "userId", "amount", "date"]
+    },
+    "Squad": {
+      "title": "Squad",
+      "description": "Squad information",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "description": "Squad ID" },
+        "name": { "type": "string", "description": "Squad name" },
+        "members": { "type": "array", "description": "List of member UIDs" }
+      },
+      "required": ["id", "name"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "User" },
+      "description": "User profiles"
+    },
+    "/raids/{raidId}": {
+      "schema": { "$ref": "Raid" },
+      "description": "Raids"
+    },
+    "/payouts/{payoutId}": {
+      "schema": { "$ref": "Payout" },
+      "description": "Payouts"
+    },
+    "/squads/{squadId}": {
+      "schema": { "$ref": "Squad" },
+      "description": "Squads"
+    }
+  }
+}

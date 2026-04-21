@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>⚡ $AMPS — Amplified Trading | Investor Report · April 2026</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#2a2a2a",
+                        "on-primary-container": "#107100",
+                        "outline": "#85967c",
+                        "surface-variant": "#353534",
+                        "tertiary-fixed-dim": "#00e1ab",
+                        "secondary-fixed-dim": "#9cd687",
+                        "tertiary-container": "#00fbbf",
+                        "inverse-on-surface": "#313030",
+                        "on-surface-variant": "#baccb0",
+                        "on-secondary-fixed": "#022100",
+                        "on-tertiary": "#003828",
+                        "on-primary-fixed-variant": "#095300",
+                        "inverse-surface": "#e5e2e1",
+                        "secondary-fixed": "#b7f2a1",
+                        "on-error": "#690005",
+                        "surface-bright": "#3a3939",
+                        "surface": "#131313",
+                        "on-primary-fixed": "#022100",
+                        "background": "#131313",
+                        "tertiary": "#ebfff4",
+                        "tertiary-fixed": "#36ffc4",
+                        "outline-variant": "#3c4b35",
+                        "surface-dim": "#131313",
+                        "on-tertiary-fixed-variant": "#00513c",
+                        "on-surface": "#e5e2e1",
+                        "error": "#ffb4ab",
+                        "on-secondary-fixed-variant": "#1e5113",
+                        "secondary": "#9cd687",
+                        "on-error-container": "#ffdad6",
+                        "primary-fixed": "#79ff5b",
+                        "on-secondary-container": "#8ec77b",
+                        "surface-container-highest": "#353534",
+                        "primary-container": "#39ff14",
+                        "surface-container-lowest": "#0e0e0e",
+                        "error-container": "#93000a",
+                        "on-secondary": "#053900",
+                        "on-tertiary-fixed": "#002116",
+                        "secondary-container": "#215415",
+                        "on-primary": "#053900",
+                        "surface-container": "#201f1f",
+                        "on-background": "#e5e2e1",
+                        "inverse-primary": "#106e00",
+                        "on-tertiary-container": "#006f53",
+                        "primary-fixed-dim": "#2ae500",
+                        "primary": "#efffe3",
+                        "surface-container-low": "#1c1b1b",
+                        "surface-tint": "#2ae500"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Space Grotesk"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .neon-glow {
+            text-shadow: 0 0 8px rgba(57, 255, 20, 0.5);
+        }
+        .neon-border {
+            border: 1px solid rgba(57, 255, 20, 0.2);
+        }
+        .glass-panel {
+            backdrop-filter: blur(20px);
+            background: rgba(42, 42, 42, 0.7);
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0e0e0e;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #39FF14;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #2ae500;
+        }
+        * {
+            scrollbar-width: thin;
+            scrollbar-color: #39FF14 #0e0e0e;
+        }
+    </style>
+<script>
+        function getTelegramLink() {
+            return "https://t.me/AmplifiedTradingBot?start=ref_amped";
+        }
+        
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('a[href*="t.me/AmplifiedTradingBot"]').forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    window.open(getTelegramLink(), '_blank');
+                });
+            });
+        });
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary">
+<main class="max-w-[1440px] mx-auto px-6 md:px-12 py-12">
+<header class="relative mb-32 pt-12">
+<div class="absolute -top-24 -left-24 w-96 h-96 bg-primary-fixed-dim/10 rounded-full blur-[120px]"></div>
+<div class="relative z-10">
+<h1 class="text-5xl md:text-8xl font-black tracking-tighter mb-6 leading-none font-headline">
+                    ⚡ $AMPS — <span class="text-primary-container neon-glow">Amplified Trading</span>
+</h1>
+<p class="text-on-surface-variant font-label tracking-widest uppercase mb-4 max-w-2xl text-xl">
+                    Investor Report · April 2026
+                </p>
+                <div class="text-xs text-zinc-500 mb-12">(Not Investment Advice / Do Your Own Research)</div>
+                
+<div class="flex flex-col md:flex-row gap-6 mb-16">
+<div class="p-6 bg-surface-container-low neon-border rounded-xl flex-1">
+<span class="block text-xs font-label text-primary-container mb-2 uppercase tracking-widest">Contract Address</span>
+<div class="flex items-center gap-3 bg-surface-container-lowest p-3 rounded-lg border border-outline-variant/20">
+<code class="text-sm text-on-surface/70 truncate">FmLUAhn4DrSubT7QYbdXBj6bjJ6nLpbqyncnqvTVpump</code>
+<span class="material-symbols-outlined text-primary-container cursor-pointer text-sm" data-icon="content_copy">content_copy</span>
+</div>
+</div>
+<div class="flex flex-col gap-4 justify-center">
+<div class="flex gap-4">
+<div class="flex items-center gap-2 px-6 py-3 bg-surface-container-high transition-colors rounded-lg text-sm">
+<span class="material-symbols-outlined text-primary-container" data-icon="rocket_launch">rocket_launch</span>
+<span class="font-bold">Solana</span>
+</div>
+<div class="flex items-center gap-2 px-6 py-3 bg-surface-container-high transition-colors rounded-lg text-sm">
+<span class="material-symbols-outlined text-primary-container" data-icon="hub">hub</span>
+<span class="font-bold">Pump.fun</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="mb-12 bg-surface-container-lowest p-8 border border-primary-container/20 rounded-2xl relative overflow-hidden">
+<div class="absolute -right-20 -top-20 w-64 h-64 bg-primary-container/5 rounded-full blur-3xl"></div>
+<h2 class="text-2xl font-bold mb-4 font-headline text-primary-container">TL;DR — Read This First</h2>
+<div class="text-xs text-zinc-500 mb-4">(Not Investment Advice / Do Your Own Research)</div>
+<p class="text-lg text-on-surface-variant leading-relaxed">
+                        Day 2. <strong class="text-on-surface"> $105k market cap. Real fees. Real team.</strong> $AMPS is the governance token for Amplified Trading — a DEX leverage platform on Solana giving traders 2–10x amplified returns with hard-capped downside risk. Token holders earn <strong class="text-primary-container">50% of all platform fees weekly</strong>, distributed pro-rata by supply held.
+                    </p>
+</div>
+
+<div class="grid grid-cols-2 md:grid-cols-5 gap-px bg-outline-variant/20 neon-border rounded-2xl overflow-hidden">
+<div class="bg-surface-container-lowest p-8 flex flex-col gap-2">
+<span class="text-[10px] font-label text-on-surface-variant uppercase tracking-widest">Market Cap (Now)</span>
+<span class="text-2xl md:text-3xl font-black text-primary-container font-headline">$105,000</span>
+</div>
+<div class="bg-surface-container-lowest p-8 flex flex-col gap-2">
+<span class="text-[10px] font-label text-on-surface-variant uppercase tracking-widest">Chat Members (Day 2)</span>
+<span class="text-2xl md:text-3xl font-black text-on-surface font-headline">846</span>
+</div>
+<div class="bg-surface-container-lowest p-8 flex flex-col gap-2">
+<span class="text-[10px] font-label text-on-surface-variant uppercase tracking-widest">Trades Today</span>
+<span class="text-2xl md:text-3xl font-black text-on-surface font-headline">206+</span>
+</div>
+<div class="bg-surface-container-lowest p-8 flex flex-col gap-2">
+<span class="text-[10px] font-label text-on-surface-variant uppercase tracking-widest">Day 1 Fees (100 users)</span>
+<span class="text-2xl md:text-3xl font-black text-on-surface font-headline">$1K - $2K</span>
+</div>
+<div class="bg-surface-container-lowest p-8 flex flex-col gap-2">
+<span class="text-[10px] font-label text-on-surface-variant uppercase tracking-widest">$1,000 = Supply %</span>
+<span class="text-2xl md:text-3xl font-black text-on-surface font-headline">~1%</span>
+</div>
+</div>
+</div>
+</header>
+
+<section class="mb-48">
+<h3 class="text-3xl font-black mb-16 flex items-center gap-4 font-headline">
+<span class="text-primary-container">///</span> THE 3-POINT THESIS
+            </h3>
+            <div class="text-xs text-zinc-500 mb-8 -mt-12">(Not Investment Advice / Do Your Own Research)</div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="group relative bg-surface-container-low p-10 rounded-2xl transition-all duration-300 hover:-translate-y-2">
+<div class="w-12 h-12 bg-primary-container/10 rounded-lg flex items-center justify-center mb-8">
+<span class="text-primary-container font-black text-xl font-headline">1</span>
+</div>
+<h4 class="text-xl font-bold mb-4 font-headline">Direction-agnostic fee machine.</h4>
+<p class="text-on-surface-variant leading-relaxed text-sm">A 3% exit fee is charged on the full leveraged position — on wins AND losses — every single trade. Revenue doesn't require the market to go up. It just needs volume.</p>
+</div>
+<div class="group relative bg-surface-container-low p-10 rounded-2xl transition-all duration-300 hover:-translate-y-2">
+<div class="w-12 h-12 bg-primary-container/10 rounded-lg flex items-center justify-center mb-8">
+<span class="text-primary-container font-black text-xl font-headline">2</span>
+</div>
+<h4 class="text-xl font-bold mb-4 font-headline">Battle-tested team, not anonymous.</h4>
+<p class="text-on-surface-variant leading-relaxed text-sm">Same team behind Market Stalker — 1,700 members, 2 years running, well-connected across major Solana call groups. Already calling $AMPS to their full network.</p>
+</div>
+<div class="group relative bg-surface-container-low p-10 rounded-2xl transition-all duration-300 hover:-translate-y-2">
+<div class="w-12 h-12 bg-primary-container/10 rounded-lg flex items-center justify-center mb-8">
+<span class="text-primary-container font-black text-xl font-headline">3</span>
+</div>
+<h4 class="text-xl font-bold mb-4 font-headline">$1,000 = ~1% of supply.</h4>
+<p class="text-on-surface-variant leading-relaxed text-sm">In a hot bull market with 2,000+ active traders, that's <strong class="text-primary-container">$355–$711 per week in rev share</strong> — recovering capital in under 3 weeks, before any token price appreciation.</p>
+</div>
+</div>
+</section>
+
+<section class="mb-48 bg-surface-container-lowest p-8 md:p-12 rounded-3xl neon-border relative overflow-hidden">
+<div class="relative z-10">
+<h3 class="text-3xl font-black mb-8 font-headline text-primary-container">SECTION 1 — HOW IT WORKS</h3>
+<h4 class="text-xl font-bold mb-4 font-headline">The Amplification Mechanic</h4>
+<p class="text-on-surface-variant mb-12 text-lg leading-relaxed">
+                    Users deposit collateral (e.g. 0.2 SOL), select an amplification (2–10x), and the platform executes the full leveraged position in a curated token. The trader captures 100% of the upside on the full position. The collateral is the maximum possible loss — the position auto-liquidates before losses exceed the collateral floor.
+                </p>
+                
+<div class="overflow-x-auto rounded-xl border border-outline-variant/30 mb-8">
+<table class="w-full text-left font-label min-w-[800px]">
+<thead class="bg-surface-container-high">
+<tr>
+<th class="p-4 text-[10px] uppercase tracking-widest text-on-surface-variant">Scenario</th>
+<th class="p-4 text-[10px] uppercase tracking-widest text-on-surface-variant">Collateral</th>
+<th class="p-4 text-[10px] uppercase tracking-widest text-on-surface-variant">Amp</th>
+<th class="p-4 text-[10px] uppercase tracking-widest text-on-surface-variant">Position Size</th>
+<th class="p-4 text-[10px] uppercase tracking-widest text-on-surface-variant">Trade Result</th>
+<th class="p-4 text-[10px] uppercase tracking-widest text-on-surface-variant">Trader Return</th>
+<th class="p-4 text-[10px] uppercase tracking-widest text-on-surface-variant">Platform Fee</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10 text-sm">
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="p-4">Win</td>
+<td class="p-4">0.2 SOL</td>
+<td class="p-4 text-primary-container">5x</td>
+<td class="p-4">1.0 SOL</td>
+<td class="p-4 text-primary-container">+20%</td>
+<td class="p-4 font-bold text-primary-container">+1.0 SOL</td>
+<td class="p-4">0.03 SOL</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="p-4">Loss</td>
+<td class="p-4">0.2 SOL</td>
+<td class="p-4 text-primary-container">5x</td>
+<td class="p-4">1.0 SOL</td>
+<td class="p-4 text-error">−20%</td>
+<td class="p-4 font-bold text-error">−0.2 SOL max</td>
+<td class="p-4">0.03 SOL</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div class="p-6 bg-primary-container/10 border-l-4 border-primary-container rounded-r-lg mb-12">
+<p class="text-on-surface text-md">
+<strong class="text-primary-container">Key insight:</strong> The platform collects fees on <em>every</em> exit regardless of outcome. This is not a pool-based model that depletes — it's a fee-for-leverage service that is self-funding from day one.
+                </p>
+</div>
+
+<h4 class="text-xl font-bold mb-6 font-headline">Platform Revenue Model</h4>
+<ul class="space-y-4 text-on-surface-variant list-none">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container mt-1" data-icon="check_circle">check_circle</span>
+<span><strong class="text-on-surface">Fee:</strong> 3% on the full leveraged position at exit (fee discounts for holders)</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container mt-1" data-icon="check_circle">check_circle</span>
+<span><strong class="text-on-surface">Distribution:</strong> 50% of all fees → $AMPS holder rev share (weekly, pro-rata)</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container mt-1" data-icon="check_circle">check_circle</span>
+<span><strong class="text-on-surface">Platform keep:</strong> 50% funds operations and own trading positions</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container mt-1" data-icon="check_circle">check_circle</span>
+<span><strong class="text-on-surface">Holder tier:</strong> 0.5–1%+ supply holders receive live trade signals (front-running intelligence)</span>
+</li>
+</ul>
+</div>
+</section>
+
+<section class="mb-48">
+<h3 class="text-3xl font-black mb-6 font-headline text-primary-container">SECTION 2 — THE TEAM</h3>
+<p class="text-on-surface-variant mb-12 text-lg leading-relaxed max-w-4xl">
+            The same team has operated <strong class="text-on-surface">The Market Stalker</strong> for 2 years — an established Solana trading signals community with 1,700 members. This is their second project, and they're calling it to every connected group in their network.
+        </p>
+<div class="overflow-x-auto rounded-2xl neon-border mb-8">
+<table class="w-full text-left font-label min-w-[600px]">
+<thead class="bg-surface-container-high">
+<tr>
+<th class="p-6 text-xs uppercase tracking-widest text-on-surface-variant w-1/3">Credibility Signal</th>
+<th class="p-6 text-xs uppercase tracking-widest text-on-surface-variant">Detail</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/20 bg-surface-container-low/50 text-sm">
+<tr>
+<td class="p-6 font-bold text-primary-container">Track Record</td>
+<td class="p-6 text-on-surface-variant">2 years running Market Stalker signals group</td>
+</tr>
+<tr>
+<td class="p-6 font-bold text-primary-container">Existing Community</td>
+<td class="p-6 text-on-surface-variant">1,700 members, actively trading Solana</td>
+</tr>
+<tr>
+<td class="p-6 font-bold text-primary-container">New Chat Growth</td>
+<td class="p-6 text-on-surface-variant">846 members in 48 hours — organic + call group activation</td>
+</tr>
+<tr>
+<td class="p-6 font-bold text-primary-container">Network</td>
+<td class="p-6 text-on-surface-variant">Connected across multiple large Solana call groups</td>
+</tr>
+<tr>
+<td class="p-6 font-bold text-primary-container">Product</td>
+<td class="p-6 text-on-surface-variant">Live, functional bot on Day 1 — the product has been going through 3 months of beta testing pre launch</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="p-6 bg-surface-container-low border border-primary-container/20 rounded-lg">
+<p class="text-on-surface text-md">
+<strong class="text-primary-container">The signal tier is the hidden edge:</strong> Holders above 0.5–1% of supply get real-time visibility into every amp trade. With thousands of concurrent trades in a hot market, this becomes a live front-running dashboard — exclusively gated to token holders, creating structural buying pressure.
+        </p>
+</div>
+</section>
+
+<section class="mb-48">
+<h3 class="text-3xl font-black mb-12 font-headline text-primary-container">SECTION 3 — THE NUMBERS</h3>
+        
+<h4 class="text-xl font-bold mb-6 font-headline flex items-center gap-2">
+<span class="w-2 h-2 bg-primary-container rounded-full animate-pulse"></span>
+            30 / 60 / 90 Day Token Projections ($1,000 entry at $105k MC)
+        </h4>
+<div class="overflow-x-auto rounded-xl border border-outline-variant/30 mb-6">
+<table class="w-full text-left font-label min-w-[900px]">
+<thead class="bg-surface-container-lowest">
+<tr>
+<th class="p-4 text-[10px] uppercase tracking-widest text-on-surface-variant">Milestone</th>
+<th class="p-4 text-[10px] uppercase tracking-widest text-on-surface-variant">Chat Size</th>
+<th class="p-4 text-[10px] uppercase tracking-widest text-on-surface-variant">Daily Platform Fees</th>
+<th class="p-4 text-[10px] uppercase tracking-widest text-on-surface-variant">Weekly Rev Share (~1%)</th>
+<th class="p-4 text-[10px] uppercase tracking-widest text-on-surface-variant">$1k Token Value</th>
+<th class="p-4 text-[10px] uppercase tracking-widest text-on-surface-variant">Multiplier</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10 bg-surface-container-low/30 text-sm">
+<tr>
+<td class="p-4 font-bold text-on-surface">Now</td>
+<td class="p-4">846</td>
+<td class="p-4">$300 – $2,100</td>
+<td class="p-4 font-bold text-primary-container">$10 – $70</td>
+<td class="p-4">$1,000</td>
+<td class="p-4">1x</td>
+</tr>
+<tr>
+<td class="p-4 font-bold text-on-surface">Day 30</td>
+<td class="p-4">~4,000</td>
+<td class="p-4">$3,750 – $28,000</td>
+<td class="p-4 font-bold text-primary-container">$125 – $933</td>
+<td class="p-4">$5,714 – $19,048</td>
+<td class="p-4 text-primary-container">5–19x</td>
+</tr>
+<tr>
+<td class="p-4 font-bold text-on-surface">Day 60</td>
+<td class="p-4">~9,000</td>
+<td class="p-4">$10,500 – $80,000</td>
+<td class="p-4 font-bold text-primary-container">$350 – $2,667</td>
+<td class="p-4">$19,048 – $66,667</td>
+<td class="p-4 text-primary-container">19–67x</td>
+</tr>
+<tr>
+<td class="p-4 font-bold text-on-surface">Day 90</td>
+<td class="p-4">~18,000</td>
+<td class="p-4">$28,000 – $210,000</td>
+<td class="p-4 font-black text-primary-container neon-glow">$933 – $7,000</td>
+<td class="p-4">$47,619 – $190,476</td>
+<td class="p-4 font-black text-primary-container">48–190x</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="mb-16 text-xs text-on-surface-variant italic max-w-4xl">
+            *Assumptions: 30% of chat = active traders; 3% exit fee on avg leveraged position; 50% fee pool to rev share; MC targets based on comparable Solana revenue-share bots at cycle peaks.*
+            <br/><span class="text-error">(Not Investment Advice / Do Your Own Research)</span>
+        </p>
+
+<div class="grid lg:grid-cols-2 gap-16">
+<div>
+<h4 class="text-xl font-bold mb-4 font-headline text-primary-container">Why The Targets Are Conservative</h4>
+<p class="text-on-surface-variant leading-relaxed mb-8">
+                    Revenue-sharing DEX tools with real fees and proven teams on Solana have previously reached <strong class="text-on-surface">$50M–$200M market cap</strong> at cycle peaks (BONKbot, Banana Gun, Trojan). The $5M–$20M Day 90 target for a functional leverage platform with a proven team is modest by comparison.
+                </p>
+
+<h4 class="text-xl font-bold mb-4 font-headline text-primary-container">Bull Market Compounding Effect</h4>
+<p class="text-on-surface-variant leading-relaxed mb-4">Three tailwinds fire simultaneously in a bull market:</p>
+<ul class="space-y-2 text-on-surface-variant list-none mb-6 text-sm">
+<li>- <strong class="text-on-surface">More users join</strong> → more total trades</li>
+<li>- <strong class="text-on-surface">Larger position sizes</strong> → higher per-trade fees</li>
+<li>- <strong class="text-on-surface">Higher conviction</strong> → more frequent trading per user</li>
+</ul>
+<p class="text-on-surface-variant leading-relaxed text-sm italic">
+                    This means fee revenue doesn't scale linearly with users — it scales with market temperature. A hot market can generate 5–10x more fees per user than a flat one.
+                </p>
+</div>
+
+<div>
+<h4 class="text-xl font-bold mb-6 font-headline text-primary-container">Capital Recovery Timeline</h4>
+<div class="overflow-x-auto rounded-xl border border-outline-variant/30">
+<table class="w-full text-left font-label">
+<thead class="bg-surface-container-lowest">
+<tr>
+<th class="p-4 text-[10px] uppercase tracking-widest text-on-surface-variant">Market Condition</th>
+<th class="p-4 text-[10px] uppercase tracking-widest text-on-surface-variant">Weeks to Recover $1,000 from Rev Share Alone</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10 bg-surface-container-low/30 text-sm">
+<tr>
+<td class="p-4">Cold / Flat</td>
+<td class="p-4">6 – 11 weeks</td>
+</tr>
+<tr>
+<td class="p-4">Warming Up</td>
+<td class="p-4">2.8 – 5.6 weeks</td>
+</tr>
+<tr class="bg-primary-container/10">
+<td class="p-4 font-bold text-primary-container">Hot / Bull</td>
+<td class="p-4 font-bold text-primary-container">1.4 – 2.8 weeks</td>
+</tr>
+<tr>
+<td class="p-4">Euphoric</td>
+<td class="p-4">Under 1 week</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+
+<section class="mb-48">
+<h3 class="text-3xl font-black mb-12 font-headline text-primary-container">RISK FACTORS</h3>
+<div class="p-8 bg-surface-container-low rounded-2xl neon-border overflow-x-auto">
+<table class="w-full text-left font-label min-w-[600px]">
+<thead class="border-b border-outline-variant/30">
+<tr>
+<th class="pb-4 text-xs uppercase tracking-widest text-on-surface-variant w-1/3">Risk</th>
+<th class="pb-4 text-xs uppercase tracking-widest text-on-surface-variant">Mitigation</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10 text-sm">
+<tr>
+<td class="py-4 pr-8 font-bold text-on-surface">Rev share % not on-chain</td>
+<td class="py-4 text-on-surface-variant">Verify distribution contract before large positions</td>
+</tr>
+<tr>
+<td class="py-4 pr-8 font-bold text-on-surface">User retention</td>
+<td class="py-4 text-on-surface-variant">Bot UX quality determines 2-week churn rate — try it first</td>
+</tr>
+<tr>
+<td class="py-4 pr-8 font-bold text-on-surface">Supply dilution</td>
+<td class="py-4 text-on-surface-variant">Confirm supply cap on-chain; check "high % holder" threshold definition</td>
+</tr>
+<tr>
+<td class="py-4 pr-8 font-bold text-on-surface">Macro delay</td>
+<td class="py-4 text-on-surface-variant">Extreme Fear may persist; size position accordingly</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="text-center py-24 relative rounded-[4rem] overflow-hidden bg-surface-container-lowest neon-border">
+<div class="absolute inset-0 opacity-10 bg-primary-container/5 mix-blend-screen"></div>
+<div class="relative z-10 max-w-4xl mx-auto px-6">
+<h3 class="text-4xl md:text-6xl font-black mb-8 font-headline leading-tight">THE WINDOW</h3>
+<p class="text-xl text-on-surface-variant mb-6 font-label leading-relaxed">
+                The market is in <strong class="text-error">Extreme Fear</strong> (Fear & Greed Index: 12/100). SOL is down ~31% in 2026. Rate cut catalysts expected later in 2026. This is the worst sentiment possible — which is exactly why the entry at $105k MC exists.
+            </p>
+<p class="text-lg text-on-surface-variant mb-12 font-label leading-relaxed">
+                When sentiment shifts, high-beta micro-cap utility tokens with real revenue tend to re-rate violently and fast. The team is connected, the product works, the fees are real, and the chat is already growing. The question isn't whether this will get discovered — it's whether you're in before it does.
+            </p>
+            
+<div class="flex flex-col md:flex-row items-center justify-center gap-6 mt-8">
+<a href="https://t.me/AmplifiedTradingBot?start=ref_amped" class="w-full md:w-auto px-12 py-5 bg-primary-container text-on-primary font-black rounded-xl hover:scale-105 transition-transform text-lg flex items-center justify-center gap-3">
+<span class="material-symbols-outlined" data-icon="smart_toy">smart_toy</span>
+                    t.me/AmplifiedTradingBot
+                </a>
+<a href="https://t.me/AmplifiedTradingBot?start=ref_amped" class="w-full md:w-auto px-12 py-5 border border-primary-container/30 text-on-surface font-bold rounded-xl hover:bg-surface-container-high transition-colors text-lg flex items-center justify-center gap-3">
+<span class="material-symbols-outlined" data-icon="public">public</span>
+                    amplified.trading
+                </a>
+</div>
+</div>
+</section>
+
+</main>
+<footer class="bg-[#0E0E0E] dark:bg-[#0E0E0E] mt-32 py-24 border-t border-outline-variant/10">
+<div class="max-w-[1440px] mx-auto px-12 flex flex-col items-center gap-8 text-center">
+<div class="text-lg font-black text-[#39FF14] font-headline neon-glow">$AMPS — Amplified Trading</div>
+        
+<div class="flex flex-col gap-2 items-center mb-4">
+<p class="text-sm font-label text-on-surface-variant"><strong class="text-on-surface">Contract Address:</strong> <code class="text-primary-container">FmLUAhn4DrSubT7QYbdXBj6bjJ6nLpbqyncnqvTVpump</code></p>
+<p class="text-sm font-label text-on-surface-variant"><strong class="text-on-surface">Chain:</strong> Solana | <strong class="text-on-surface">Website:</strong> <a href="https://t.me/AmplifiedTradingBot?start=ref_amped">t.me/AmplifiedTradingBot</a> | <strong class="text-on-surface">Bot:</strong> <a href="https://t.me/AmplifiedTradingBot?start=ref_amped">t.me/AmplifiedTradingBot</a></p>
+</div>
+
+<p class="text-xs text-[#E5E2E1]/40 max-w-3xl font-body leading-relaxed italic border-t border-[#E5E2E1]/10 pt-8 mt-4">
+            *This report is for informational purposes only and does not constitute financial advice. Cryptocurrency investments are highly speculative. All projections are estimates based on early-stage data. Never invest more than you can afford to lose.*
+            <br/><span class="text-error">(Not Investment Advice / Do Your Own Research)</span>
+        </p>
+</div>
+</footer>
+</body></html>
